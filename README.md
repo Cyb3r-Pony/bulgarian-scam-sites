@@ -2,6 +2,8 @@
 
 A lightweight, fast and user-friendly web application for identifying **investment and crypto scam websites**, based on **official data from the Cybercrime Directorate of the Bulgarian Ministry of Interior (ГДБОП – Дирекция „Киберпрестъпност“)**.
 
+**You can find the website here: https://cyb3r-pony.github.io/bulgarian-scam-sites/**
+
 This project aims to provide:
 - A **searchable** list of verified fraudulent domains
 - Clear guidance on **how to detect scams**
